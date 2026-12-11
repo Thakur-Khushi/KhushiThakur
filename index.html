@@ -324,26 +324,79 @@
         <h2>Projects</h2>
         <div class="projects-grid">
           <div class="project-card">
-            <h3>Food Delivery Website</h3>
-            <p>Full-stack Django food delivery app with login, menu, cart, orders, and deployment.</p>
+            <h3>Email Campaign Scheduler</h3>
+            <p>Full-stack app with Google OAuth to upload CSV recipient lists and schedule delayed, rate-limited
+              emails. Sends run as BullMQ delayed jobs with PostgreSQL as the source of truth, atomic DB claims to
+              prevent duplicate sends, crash recovery, and Redis rate limits shared across workers.</p>
             <div class="project-tags">
-              <span>Python</span><span>Django</span><span>HTML</span><span>JavaScript</span><span>MySQL</span>
+              <span>TypeScript</span><span>Node.js</span><span>PostgreSQL</span><span>Redis</span><span>BullMQ</span><span>React</span>
             </div>
             <div class="project-links">
-              <a href="https://khushi010305.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">View
-                Project</a>
+              <a href="https://github.com/Thakur-Khushi/Email-Campaign-Scheduler" target="_blank"
+                rel="noopener noreferrer">GitHub</a>
             </div>
           </div>
           <div class="project-card">
-            <!-- <img src="images/image.png" alt="Project 1">-->
-            <h3>Data Structure Visualizer </h3>
-            <p>Interactive visualizer for data structures and sorting algorithms with JavaScript animations.</p>
+            <h3>Personalization Engine</h3>
+            <p>Hybrid classifier mapping e-commerce events to 5 shopper behavior states with recommended actions.
+              Rules-first pipeline with deterministic scoring, then an LLM explains the evidence; output hardened with
+              Zod validation, confidence clamping and a rule-based fallback.</p>
             <div class="project-tags">
-              <span>HTML5</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span>
+              <span>React</span><span>Node.js</span><span>Express</span><span>Groq (Llama 3.3)</span><span>Zod</span>
             </div>
             <div class="project-links">
-              <a href="https://thakur-khushi.github.io/Data-Structure/">View Project</a>
-
+              <a href="https://github.com/Thakur-Khushi/personalization-engine" target="_blank"
+                rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>Job Portal</h3>
+            <p>MERN job portal with 86 automated API tests (Jest, Supertest, in-memory MongoDB) covering auth, job
+              postings and applications. Secured with refresh-token rotation, rate limiting, Helmet headers, role
+              checks and upload validation.</p>
+            <div class="project-tags">
+              <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Thakur-Khushi/job-portal" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>TaskTrack (QA Automation)</h3>
+            <p>Flask task manager with a Selenium + pytest regression suite (Page Object Model) and HTML test reports.
+              4 seeded bugs all caught in v1.0 and clean in v1.1; exploratory testing uncovered 5 more defects.</p>
+            <div class="project-tags">
+              <span>Python</span><span>Flask</span><span>SQLite</span><span>Selenium</span><span>pytest</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Thakur-Khushi/TaskTrack" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>QuickBite Food Delivery</h3>
+            <p>Modular Django app (users, menu, cart, orders) with an AJAX cart and four-stage order tracking.
+              Production config secured with environment variables, HTTPS redirects, HSTS and secure cookies.</p>
+            <div class="project-tags">
+              <span>Python</span><span>Django</span><span>JavaScript (AJAX)</span><span>MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="https://khushi010305.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+              <a href="https://github.com/Thakur-Khushi/food_delivery" target="_blank"
+                rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+          <div class="project-card">
+            <h3>Data Structure Visualizer</h3>
+            <p>14 animated visualizers (AVL rotations, hashing, Prim's MST, sorting) with step controls, backed by 22
+              unit tests.</p>
+            <div class="project-tags">
+              <span>JavaScript</span><span>HTML5</span><span>Tailwind CSS</span>
+            </div>
+            <div class="project-links">
+              <a href="https://thakur-khushi.github.io/Data-Structure/" target="_blank" rel="noopener noreferrer">Live
+                Demo</a>
+              <a href="https://github.com/Thakur-Khushi/Data-Structure" target="_blank"
+                rel="noopener noreferrer">GitHub</a>
             </div>
           </div>
           <div class="project-card">
